@@ -1,1 +1,2 @@
-"Hello World"
+"Hello World" "watashi wa satishu desu ka"
+
